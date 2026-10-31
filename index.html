@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hokio APT Repository</title>
+    <style>
+      body { max-width: 760px; margin: 4rem auto; padding: 0 1.25rem; font: 16px/1.6 system-ui, sans-serif; color: #132238; }
+      code, pre { background: #f2f5f8; border-radius: .4rem; }
+      code { padding: .1rem .3rem; }
+      pre { padding: 1rem; overflow: auto; }
+      a { color: #1167b1; }
+    </style>
+  </head>
+  <body>
+    <h1>Hokio APT Repository</h1>
+    <p>Official signed packages for Hokio Agent on Ubuntu and Debian.</p>
+    <pre>curl -fsSL https://m-nader90.github.io/hokio-apt/hokio-archive-keyring.gpg \
+  | sudo tee /etc/apt/keyrings/hokio-archive-keyring.gpg &gt;/dev/null</pre>
+    <p>See the <a href="https://github.com/m-nader90/hokio-apt">installation guide</a>.</p>
+  </body>
+</html>
+

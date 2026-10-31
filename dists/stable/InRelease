@@ -1,0 +1,50 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Acquire-By-Hash: yes
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sat, 31 Oct 2026 14:03:33 +0000
+Description: Official signed APT repository for Hokio Agent
+Label: Hokio
+Origin: Hokio
+Suite: stable
+MD5Sum:
+ 76bef556ed519ebea4943567dd105e2f              221 Release
+ 918a924bf1eb23851a315650fed04ce8              691 main/binary-amd64/Packages
+ 31fc47b2e5f10421f6d3e004a06cd8c0              485 main/binary-amd64/Packages.gz
+ f04c054d11ba4eded210ac3e3ebc8c46              691 main/binary-arm64/Packages
+ 91e82f45bbaa311a66323fb57d1b3544              483 main/binary-arm64/Packages.gz
+SHA1:
+ c6a4da12fe877f2cb849971c88187106a2c5e958              221 Release
+ bc5a376b6189a026abc53a4cd52ae6859a890460              691 main/binary-amd64/Packages
+ 96b267f322907f3590092b36ddac645ae632dabb              485 main/binary-amd64/Packages.gz
+ da7662d292218e7e2ce3a3d935f392db62971989              691 main/binary-arm64/Packages
+ 2d1735130eddbcf572bcce02a6c1c892157bfc67              483 main/binary-arm64/Packages.gz
+SHA256:
+ 3b3f6c5dbc2a477a1615a8a7af2bfb6b085f6cffaf8c8a3440b34579386089d8              221 Release
+ bb990e8fe7f1829880600733f713f59220d7dfd49245d84e4e25fab4666202f6              691 main/binary-amd64/Packages
+ 18c44e5922e1d82497c2c7f5c3434ad9c32128365c8588339bfd8a7f09d1bac3              485 main/binary-amd64/Packages.gz
+ a08371d37cb8b4e7263f4ddd3362377075be68a4631e8b07d5bd74007c4b44c5              691 main/binary-arm64/Packages
+ f2f02bb00cd898dd1521f040ba1cb5a9541acffb02254dda40956b36ffe0045a              483 main/binary-arm64/Packages.gz
+SHA512:
+ 56d5499e8994b4cb35e3656f1ffeef7902e52d8c115d5d537cdf519bbbd0caeb8b337609e545ed1ff560b3593534b73aff57c582f9af8749d2c0136c225b9cc1              221 Release
+ a76b4808361a342bc361fcf09f5acba3364621406ee310c1bd446188e4f58dc9dbad33b780c8c53bfa04584b8f67f3a1571e9441ec6d85f7ba25139549fbde62              691 main/binary-amd64/Packages
+ 0faeb2f91f33dfff9f5f377bc440293b7b869bc731b9edefe232960b3e7455aa9f11ffad3ac17d207f94fe547adf38a1bb50da5971a6c3839667e0ac8b698ad9              485 main/binary-amd64/Packages.gz
+ 3ac322877fa96d6093c2cc7a5fed8a590ce601cdfa84da4228e46f85fa97dfdb953c60eddade01bc8b9ebcf4a57ef959b40a4d18aa713574c6addad4396b6ceb              691 main/binary-arm64/Packages
+ 1ed57623dd8ae8f54fd4907cc8cb2e2cd272dbddc10231fb219a5208d04f18df5740a375103d82473d31b39d85bd6f145d2f9f4540f5de9b0df70a02c1db5bd5              483 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEExfgJ/wH/7p9Q3ZfMgjsPKBU5mAkFAmrl9TUACgkQgjsPKBU5
+mAmcIQv+KhiDXgmdgTmo0EuKRDHYONC3b3H+lF4ULHB14AZ0IMb4uSkB8dRXrEeE
+3KpPjwDtgFibcRALiqZIG0Jk+nuROntzTxvXfLTI8qaR4E4bN5zDO9EiQrg8gc7e
+OTLRPtRu3L7nxZjS8QfJFOtINMiRWf9aJGi/KR4qrnGWLkJHEDuqDW+KdWFh/lN+
+u/mq+QWFHmVICk1LTHy+tBkYLlr7OmC0g7Es19ZoLNn9UY2BVkoSvJFLb/gwJxjQ
+FXNDNxTYMeoAF6CURlQasv5g/pwewkkcDTngeDxN35SMb9XCJhyxAX/9QIEzP2iW
+uxG6X/J2kvsR2XmaZtuRulrt7iNQWAKOajf9lUGyA5PjSYfrLzXh+r/VsEJKnjrS
+iBhU09QeHGrgkBcV/b5MNWFGm2GNJaDKyi5D+qzgrhFAS0MX5cvGs7UpywHV8roy
+HlM491qJQMOqfbbqkXgPk3yPxOjyZazvXpveo00pvhH0WwpYslfRPpcm7yP8fyJz
+l2/cbXNZ
+=/FM+
+-----END PGP SIGNATURE-----
