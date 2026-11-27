@@ -1,3 +1,21 @@
+Package: hokio
+Version: 0.2.0~alpha.7
+Architecture: arm64
+Maintainer: Takhayal <packages@hokio.top>
+Depends: ca-certificates
+Filename: pool/main/h/hokio/hokio_0.2.0~alpha.7_arm64.deb
+Size: 1407998
+MD5sum: 9707e1d3fa7ee9e2adfa36d9a2ce4cee
+SHA1: 69cd688c0b68effb2d7985a4d4a0dad791e9f72e
+SHA256: 3162ae6ea7ef814c9814e0152e029c355d0cc52f32feaec1bce84a8f1e741ad6
+Section: net
+Priority: optional
+Homepage: https://hokio.dev
+Description: Secure outbound connector for Hokio
+ Hokio Agent gives a local application a permanent HTTPS URL without opening
+ an inbound firewall port. Registration uses a short-lived one-time code and
+ the connector runs as the current user.
+
 Package: hokio-agent
 Version: 0.1.0
 Architecture: arm64

@@ -5,46 +5,46 @@ Acquire-By-Hash: yes
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Sat, 31 Oct 2026 14:03:33 +0000
+Date: Fri, 27 Nov 2026 16:55:41 +0000
 Description: Official signed APT repository for Hokio Agent
 Label: Hokio
 Origin: Hokio
 Suite: stable
 MD5Sum:
- 76bef556ed519ebea4943567dd105e2f              221 Release
- 918a924bf1eb23851a315650fed04ce8              691 main/binary-amd64/Packages
- 31fc47b2e5f10421f6d3e004a06cd8c0              485 main/binary-amd64/Packages.gz
- f04c054d11ba4eded210ac3e3ebc8c46              691 main/binary-arm64/Packages
- 91e82f45bbaa311a66323fb57d1b3544              483 main/binary-arm64/Packages.gz
+ a954c2ceb1a09639232eba687cd67205              221 Release
+ 2eee0f783208a32509d7c9469d6fcce6             1354 main/binary-amd64/Packages
+ 83098ab1f1f94929b41cd4262c99c1cc              629 main/binary-amd64/Packages.gz
+ 9b8511c7b06e063a3b98cf83bb97a192             1354 main/binary-arm64/Packages
+ 7fafa6f0ed300e863fcfe5eeffd13cda              626 main/binary-arm64/Packages.gz
 SHA1:
- c6a4da12fe877f2cb849971c88187106a2c5e958              221 Release
- bc5a376b6189a026abc53a4cd52ae6859a890460              691 main/binary-amd64/Packages
- 96b267f322907f3590092b36ddac645ae632dabb              485 main/binary-amd64/Packages.gz
- da7662d292218e7e2ce3a3d935f392db62971989              691 main/binary-arm64/Packages
- 2d1735130eddbcf572bcce02a6c1c892157bfc67              483 main/binary-arm64/Packages.gz
+ 103bd03933ad991265234c692de86030df80e178              221 Release
+ 0b68e38f98e7d9dd9308a8d6f956b0ee14917c32             1354 main/binary-amd64/Packages
+ 67153615cc4cd29e3e74f6caacfcc12433bf45cf              629 main/binary-amd64/Packages.gz
+ e684632b55e7381fe96ce624f0fbbeda4566638b             1354 main/binary-arm64/Packages
+ ef6b9dac87dbfe5805bec911b623112674540141              626 main/binary-arm64/Packages.gz
 SHA256:
- 3b3f6c5dbc2a477a1615a8a7af2bfb6b085f6cffaf8c8a3440b34579386089d8              221 Release
- bb990e8fe7f1829880600733f713f59220d7dfd49245d84e4e25fab4666202f6              691 main/binary-amd64/Packages
- 18c44e5922e1d82497c2c7f5c3434ad9c32128365c8588339bfd8a7f09d1bac3              485 main/binary-amd64/Packages.gz
- a08371d37cb8b4e7263f4ddd3362377075be68a4631e8b07d5bd74007c4b44c5              691 main/binary-arm64/Packages
- f2f02bb00cd898dd1521f040ba1cb5a9541acffb02254dda40956b36ffe0045a              483 main/binary-arm64/Packages.gz
+ e27753658d7a0a9b16e5116243f967badb410f18ee7aa6a27370b797f951c10b              221 Release
+ 4960aeebbf55db339d0f717fc45177a4bb589e1cc3004b97dff6a642ce6baca4             1354 main/binary-amd64/Packages
+ c82e0ebb83850df6f9e5393be42ab75290dbd6380bce34f6820489733366060e              629 main/binary-amd64/Packages.gz
+ a790235e860d4115cfcebbb24b99a343b8aee8b8e36a91a268be449ee84de9c1             1354 main/binary-arm64/Packages
+ f2a09af3439577c448b1b5835bde6f3e786b5fddfbc25b96423a3f0fbeaa79e6              626 main/binary-arm64/Packages.gz
 SHA512:
- 56d5499e8994b4cb35e3656f1ffeef7902e52d8c115d5d537cdf519bbbd0caeb8b337609e545ed1ff560b3593534b73aff57c582f9af8749d2c0136c225b9cc1              221 Release
- a76b4808361a342bc361fcf09f5acba3364621406ee310c1bd446188e4f58dc9dbad33b780c8c53bfa04584b8f67f3a1571e9441ec6d85f7ba25139549fbde62              691 main/binary-amd64/Packages
- 0faeb2f91f33dfff9f5f377bc440293b7b869bc731b9edefe232960b3e7455aa9f11ffad3ac17d207f94fe547adf38a1bb50da5971a6c3839667e0ac8b698ad9              485 main/binary-amd64/Packages.gz
- 3ac322877fa96d6093c2cc7a5fed8a590ce601cdfa84da4228e46f85fa97dfdb953c60eddade01bc8b9ebcf4a57ef959b40a4d18aa713574c6addad4396b6ceb              691 main/binary-arm64/Packages
- 1ed57623dd8ae8f54fd4907cc8cb2e2cd272dbddc10231fb219a5208d04f18df5740a375103d82473d31b39d85bd6f145d2f9f4540f5de9b0df70a02c1db5bd5              483 main/binary-arm64/Packages.gz
+ 50385d5bea952333c3e82da66667560159d5968cad343f5d4d6f0d05ac017c0f2535d7f773e58cfcb8dbabb15b58cde6141c0d95dcf69dea7187aa3dce522115              221 Release
+ aa4c8aa8516cf316511bf960c19bcd45376f5f112639ba3a58780525689d7e233abc62ff1bb97a3cbbf6d016a7b3378b79f121bb8bc619c6575c1b941f427c2d             1354 main/binary-amd64/Packages
+ b832e5f2680b6eb76a51017fa268d0fa18738b8266477ae2fb7614005ca1a9cbe572a2348b6134239c3554f721ac3d49e61eb4a94c314c8c2fa61d4871dbc377              629 main/binary-amd64/Packages.gz
+ 824fedb9de6cf39020b61a4e98d90545c5c334059bdbf6b671bbc64d7ffa2758c70319170d5ba8fc076e828d119e352c205ed1d26f0d2e4f593b53f1d37cfde1             1354 main/binary-arm64/Packages
+ b50c288adc614618bdb17974c46baa49b04a2d957e616c2239f7dde07e57d6a4b4b46d244f17f35aaf12c579d8ce6649026e8b5e6a3d7469f896c8c2238bd9b4              626 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEExfgJ/wH/7p9Q3ZfMgjsPKBU5mAkFAmrl9TUACgkQgjsPKBU5
-mAmcIQv+KhiDXgmdgTmo0EuKRDHYONC3b3H+lF4ULHB14AZ0IMb4uSkB8dRXrEeE
-3KpPjwDtgFibcRALiqZIG0Jk+nuROntzTxvXfLTI8qaR4E4bN5zDO9EiQrg8gc7e
-OTLRPtRu3L7nxZjS8QfJFOtINMiRWf9aJGi/KR4qrnGWLkJHEDuqDW+KdWFh/lN+
-u/mq+QWFHmVICk1LTHy+tBkYLlr7OmC0g7Es19ZoLNn9UY2BVkoSvJFLb/gwJxjQ
-FXNDNxTYMeoAF6CURlQasv5g/pwewkkcDTngeDxN35SMb9XCJhyxAX/9QIEzP2iW
-uxG6X/J2kvsR2XmaZtuRulrt7iNQWAKOajf9lUGyA5PjSYfrLzXh+r/VsEJKnjrS
-iBhU09QeHGrgkBcV/b5MNWFGm2GNJaDKyi5D+qzgrhFAS0MX5cvGs7UpywHV8roy
-HlM491qJQMOqfbbqkXgPk3yPxOjyZazvXpveo00pvhH0WwpYslfRPpcm7yP8fyJz
-l2/cbXNZ
-=/FM+
+iQGzBAEBCgAdFiEExfgJ/wH/7p9Q3ZfMgjsPKBU5mAkFAmsJtg0ACgkQgjsPKBU5
+mAlWggv/XDbPdxrwWDWAVwY34kX2Beh0Sgizie+/x3uq1um2+uNDy7JdW9b6eZVH
+zfDhewKB2TM4iFrz+kTKBOkQSRPlUH+qscMY8dLgg+X5ZyKLUIOamWMnflfQkFyj
+OfYxAaRxApPklFBYvASLVa0LOMkf9kaJpY6m1V2AkYAdTM/8JvyIW6Fa8k/ZLR9W
+Rt9AyikNx0zB6sTVO03KneskbIpzvtYAEdXfmuvvDAZxTC/gEtYQYGlxAN+V+NCQ
+PkZYf0338QJNuNd0GeVP7/a/eC5bP650rT5HmbXstqn8pcx1b4zh/uy2NQBKao4T
+H6J/3iXQFPG4+9Lydl33o16VqEuxA8nSr4gwlbA+q+wRglpzO4cm9HSsDLMtY0mQ
+nisaiJXVD6OGFQRRpVQDQRmWn/G7EHP+W+7bTpRoyVLTQbK1lEqwKe68ro//8jP1
+VVHLuYNr80x5YbbITWDZk/RyyW1zWMMzB491Vzz/TYvzzdIci0YWDruxKFxy5R8D
+D6yBL+xn
+=LwHn
 -----END PGP SIGNATURE-----
