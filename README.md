@@ -13,33 +13,18 @@ curl -fsSL https://m-nader90.github.io/hokio-apt/hokio-archive-keyring.gpg \
 echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/hokio-archive-keyring.gpg] https://m-nader90.github.io/hokio-apt stable main" \
   | sudo tee /etc/apt/sources.list.d/hokio.list >/dev/null
 sudo apt update
-sudo apt install hokio-agent
+sudo apt install hokio
 ```
 
-After installation, register the device and enable automatic startup for the
-current user:
+Run `hokio --version` and `hokio setup` to connect a local app. Use `hokio run` to start the connection.
 
-```bash
-hokio-agent login --port 5000
-hokio-agent service install --start
-```
-
-## Update or remove
-
-```bash
-sudo apt update && sudo apt upgrade hokio-agent
-sudo apt purge hokio-agent
-```
-
-Removing the package intentionally leaves the current user's connector state
-in `~/.config/hokio`. Run `hokio-agent logout --yes` before removal when the
-local credential should also be revoked locally.
+The native package installs `/usr/bin/hokio`. The existing `hokio-agent` package, executable, device credentials and running services are managed separately. Installing the native package does not start a service. Upgrade an installed native package with `sudo apt install --only-upgrade hokio`.
 
 ## Supported architectures
 
 - `amd64`
 - `arm64`
 
-Packages are generated from the verified glibc release binaries published in
+Packages are generated from the verified release binaries published in
 [`m-nader90/hokio-releases`](https://github.com/m-nader90/hokio-releases).
 
