@@ -8,8 +8,7 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
+  actions: read
 concurrency:
   group: apt-compat
   cancel-in-progress: false
@@ -17,9 +16,11 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-24.04
-    environment: github-pages
+    outputs:
+      changed: ${{ steps.source.outputs.changed }}
     steps:
       - name: Fetch the canonical repository by permanent ID
+        id: source
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -28,11 +29,18 @@ jobs:
           case "$repo" in HokioDev/hokio-apt|m-nader90/hokio-apt) ;; *) exit 1 ;; esac
           git clone -q --depth=1 --single-branch --branch main "https://github.com/$repo.git" upstream
           test "$(gh api "repos/$repo" --jq .id)" = 1440912250
-          git -C upstream rev-parse HEAD
+          rev=$(git -C upstream rev-parse HEAD)
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            published=$(curl -fsSL --max-time 20 https://m-nader90.github.io/hokio-apt/revision.txt || true)
+            if [ "$rev" = "$published" ]; then exit 0; fi
+          fi
+          echo "changed=true" >> "$GITHUB_OUTPUT"
           mkdir site
+          echo "$rev" > site/revision.txt
           git -C upstream archive HEAD dists pool hokio-archive-keyring.gpg hokio-archive-keyring.asc index.html .nojekyll | tar -x -C site
           test -z "$(find site -type l -print -quit)"
       - name: Verify pinned key, signed metadata and package hashes
+        if: steps.source.outputs.changed == 'true'
         working-directory: site
         run: |
           set -euo pipefail
@@ -51,6 +59,27 @@ jobs:
             grep -qx 'Package: hokio-agent' "$file"
           done
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+        if: steps.source.outputs.changed == 'true'
         with:
           path: site
+      - name: Wait for GitHub to list the uploaded Pages artifact
+        if: steps.source.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for delay in 1 2 4 8 16; do
+            sleep "$delay"
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq '.artifacts[].name' | grep -qx github-pages; then exit 0; fi
+          done
+          exit 1
+
+  deploy:
+    needs: sync
+    if: needs.sync.outputs.changed == 'true'
+    runs-on: ubuntu-24.04
+    environment: github-pages
+    permissions:
+      pages: write
+      id-token: write
+    steps:
       - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
